@@ -1,7 +1,6 @@
 {
   "meta": {
     "title": "Whale background",
-    "description": "Ships seven blue-whale photos from 影视飓风 (Mediastorm) and turns the DeepSeek Harness Web GUI (shared by the browser and desktop app) into a deep-sea workspace. Open the Blue whale background plugin, scroll to Included components, and click the Blue whale background › title to open Choose a wallpaper, then click any photo. Blue Whale 02 is the default. There is no separate Configure button; the Running switch only enables or disables the plugin. All seven photos share the same light and dark styles, and the choice is saved in the current DSH profile. Disabling the plugin restores the default interface. The desktop app's window layers are covered too; photo source and license notes are in README and CREDITS.",
-    "detail": "docs/DETAIL.md"
+    "description": "Ships seven blue-whale photos from 影视飓风 (Mediastorm) and turns the DeepSeek Harness Web GUI (shared by the browser and desktop app) into a deep-sea workspace. Open the Blue whale background plugin, scroll to Included components, and click the Blue whale background › title to open Choose a wallpaper, then click any photo. Blue Whale 02 is the default. There is no separate Configure button; the Running switch only enables or disables the plugin. A full illustrated tutorial is on this page below. All seven photos share the same light and dark styles, and the choice is saved in the current DSH profile. Disabling the plugin restores the default interface. The desktop app's window layers are covered too; photo source and license notes are in README and CREDITS."
   }
 }
