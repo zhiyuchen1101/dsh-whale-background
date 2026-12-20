@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-whale-background',
+  id: 'dsh-whale-background',
   factory(require) {
     const image = 'url("/dsh-whale-background/image.jpg")'
     const css = `

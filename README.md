@@ -1,6 +1,8 @@
 # 蓝鲸背景
 
-把桌面上的《蓝鲸 2》照片设为 DeepSeek Harness Web GUI 的全窗口背景。
+用影视飓风素材库的《蓝鲸-02》，让 DeepSeek Harness Web GUI 沉入一片深海。
+
+![蓝鲸背景效果（预览图中的会话列表、工作区名与账号已隐藏）](docs/preview.png)
 
 ## 素材来源与致谢
 
@@ -8,7 +10,13 @@
 
 ## 安装
 
-这是一个 DSH bundle 包。在 DSH 的「插件」页点「添加插件」，选择本仓库目录进行本地安装；安装后立即生效。
+在 DSH 的「插件」页点「添加插件」，填入本仓库地址：
+
+```text
+https://github.com/zhiyuchen1101/dsh-whale-background
+```
+
+安装后插件会自动启用。也可以先克隆本仓库，再在「添加插件」里选择本地目录。仅作用于 Web GUI；停用插件即恢复默认界面。
 
 ## 效果
 
