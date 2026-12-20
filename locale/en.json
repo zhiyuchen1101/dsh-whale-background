@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Whale background",
-    "description": "Turns the DeepSeek Harness Web GUI into a deep-sea workspace with Blue Whale 02 from the 影视飓风 (Mediastorm) material library. The photo fills the window while the main panel, sidebar, and composer become ocean-glass surfaces; dark mode keeps the whale crisp and adds a softer type hierarchy. Works in light and dark themes; disabling the plugin restores the default interface. Web GUI only; photo source and license notes are in README and CREDITS.",
+    "description": "Turns the DeepSeek Harness Web GUI (shared by the browser and desktop app) into a deep-sea workspace with Blue Whale 02 from the 影视飓风 (Mediastorm) material library. The photo fills the window while the main panel, sidebar, and composer become ocean-glass surfaces; dark mode keeps the whale crisp and adds a softer type hierarchy. Works in light and dark themes; disabling the plugin restores the default interface. The desktop app's window layers are covered too; photo source and license notes are in README and CREDITS.",
     "detail": "docs/DETAIL.md"
   }
 }

@@ -64,6 +64,30 @@ body[data-ds-dark-theme] b {
   display: none !important;
 }
 
+/* Desktop app: the Electron window paints the centre and right tracks with
+   the opaque base fill when it needs to cover macOS sidebar vibrancy or the
+   Windows caption. Let the wallpaper through there too, exactly as on Web. */
+[data-plugin="@deepseek-ai/dsh-client-ui-layout"] [class$="_centerCol"],
+[data-plugin="@deepseek-ai/dsh-client-ui-layout"] [class$="_rightbarCol"] {
+  background: transparent !important;
+}
+
+/* macOS moves the sidebar/centre hairline to the centre column's left edge. */
+html[data-platform="darwin"] [data-plugin="@deepseek-ai/dsh-client-ui-layout"] [class$="_centerCol"] {
+  border-left-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+html[data-platform="darwin"] body[data-ds-dark-theme] [data-plugin="@deepseek-ai/dsh-client-ui-layout"] [class$="_centerCol"] {
+  border-left-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Windows keeps a web-side caption band above the frame. The native window
+   controls overlay is still Electron-owned, but the web band need not paint
+   an opaque block over the wallpaper. */
+html[data-windows-titlebar] [data-plugin="@deepseek-ai/dsh-client-ui-layout"] [class$="_frame"]::before {
+  background: transparent !important;
+}
+
 [data-plugin="@deepseek-ai/dsh-client-ui-conversation"] [data-phase] {
   background: transparent !important;
 }
