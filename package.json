@@ -1,7 +1,7 @@
 {
   "name": "dsh-whale-ocean-glass",
-  "version": "1.2.0",
-  "description": "Ocean-glass whale background for the DeepSeek Harness Web GUI, in the browser and desktop app",
+  "version": "1.3.0",
+  "description": "Seven ocean-glass blue-whale backgrounds for the DeepSeek Harness Web GUI, with a picker in the Plugins page",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zhiyuchen1101/dsh-whale-background.git"
@@ -21,7 +21,8 @@
     "index.js",
     "client.js",
     "cordis.patch.yml",
-    "whale-2.jpg",
+    "wallpapers/*.jpg",
+    "thumbs/*.jpg",
     "locale/*.json",
     "icon.svg",
     "README.md",
@@ -36,8 +37,14 @@
       "platform": "web",
       "immediately": true,
       "inject": [
-        "@deepseek-ai/dsh-client-ui-layout"
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings"
       ]
     }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.0"
   }
 }
