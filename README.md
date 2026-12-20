@@ -35,7 +35,7 @@ DSH 桌面版是 Electron 外壳，内嵌的仍是同一套 Web 界面、Web 服
 
 桌面版的深色主题是桌面 profile 自己的设置；如果打开后仍是浅色，在桌面版的「设置 → 通用 → 外观」里选深色即可。
 
-> 验证说明：桌面部分按 DSH Desktop 源码里的 `data-platform` / `data-windows-titlebar` 窗口规则实现，并在浏览器里用对应属性模拟验证；本地开发环境未安装桌面版，原生窗口外壳与安装流程尚未实机回归。
+> 验证说明：桌面部分按 DSH Desktop 源码里的 `data-platform` / `data-windows-titlebar` 窗口规则实现，并在浏览器里用对应属性模拟验证。已在 macOS 上用 DSH Desktop 0.3.0-rc.4 实机验证：从本地目录安装并启用后，主栏与右栏背景透明、壁纸铺满窗口，重启桌面版后仍生效，macOS 原生红黄绿按钮显示正常；Windows 桌面版与标题栏配色尚未实机回归。
 
 ## 深色字体层次
 
