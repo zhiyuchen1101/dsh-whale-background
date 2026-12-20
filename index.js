@@ -10,7 +10,7 @@ export function apply(ctx) {
     () =>
       ctx.webServer.register({
         kind: 'exact',
-        path: '/dsh-whale-background/image.jpg',
+        path: '/dsh-whale-ocean-glass/image.jpg',
         auth: 'anonymous',
         resource: async () =>
           new Response(await image, {

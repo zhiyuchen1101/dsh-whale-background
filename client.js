@@ -1,7 +1,7 @@
 window.__ModuleLoader__.load({
-  id: 'dsh-whale-background',
+  id: 'dsh-whale-ocean-glass',
   factory(require) {
-    const image = 'url("/dsh-whale-background/image.jpg")'
+    const image = 'url("/dsh-whale-ocean-glass/image.jpg")'
     const css = `
 html,
 body {

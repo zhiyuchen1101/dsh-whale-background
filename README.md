@@ -10,13 +10,21 @@
 
 ## 安装
 
-在 DSH 的「插件」页点「添加插件」，填入本仓库地址：
+在 DSH 的「插件」页点「添加插件」，填入 npm 包名：
+
+```text
+dsh-whale-ocean-glass
+```
+
+浏览器版与桌面版都在各自应用的「插件」页安装。安装后插件会自动启用；停用插件即恢复默认界面。用 npm 包名安装的副本能接收 DSH 的版本检查，后续新版会在插件页提供「更新」。
+
+也可以填本仓库地址（GitHub 直连）：
 
 ```text
 https://github.com/zhiyuchen1101/dsh-whale-background
 ```
 
-浏览器版与桌面版都在各自应用的「插件」页安装。安装后插件会自动启用；也可以先克隆本仓库，再在「添加插件」里选择本地目录。停用插件即恢复默认界面。
+GitHub 直连安装固定在安装时的提交，不会出现版本更新提示，需要更新时先卸载再安装。npm 上的 `dsh-whale-background` 是另一位作者的同名插件；本插件的 npm 包名是 `dsh-whale-ocean-glass`。如果之前装过旧包 `dsh-whale-background`，请先在插件页卸载它，再安装 `dsh-whale-ocean-glass`。也可以先克隆本仓库，再在「添加插件」里选择本地目录。
 
 ## 效果
 
