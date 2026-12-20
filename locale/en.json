@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whale background",
+    "description": "Uses the Blue Whale 2 photo as a full-window background for the Web GUI. In dark theme a thin deep-ocean tint leaves the whale crisp and visible; in light theme an ocean-glass blur keeps text readable. The sidebar and composer use translucent blur. Dark-mode type uses option B only: primary text settles to soft off-white #E3E7EE, and bold text keeps that color while adding a 0.25px same-color stroke; no extra font is loaded and heading colors or letter spacing are unchanged. The image is served from the bundle's /dsh-whale-background/image.jpg route (2560×1920, about 1 MB); disabling the plugin restores the default solid background and text colors. Photo material: Blue Whale 02 from the 影视飓风 (Mediastorm) material library; thanks to 影视飓风 for providing it."
+  }
+}
